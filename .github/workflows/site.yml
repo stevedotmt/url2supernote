@@ -21,6 +21,6 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: flox/install-flox-action@5bb9eaaffbeaa699a8251a1ae21ecf4c8e0e37d4 # v2.7.0
+      - uses: flox/install-flox-action@01c62cd3b05c23d6d9ed6d420a6f7dcf1ee6437b # v2.8.0
       - name: Dry-run deploy
         run: flox activate -- bash -c 'cd infra/cloudflare && wrangler deploy --dry-run'

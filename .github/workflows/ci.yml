@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: flox/install-flox-action@5bb9eaaffbeaa699a8251a1ae21ecf4c8e0e37d4 # v2.7.0
+      - uses: flox/install-flox-action@01c62cd3b05c23d6d9ed6d420a6f7dcf1ee6437b # v2.8.0
       - name: go mod tidy
         run: flox activate -- bash -c 'cd app && go mod tidy -diff'
       - name: Lint
@@ -36,7 +36,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: flox/install-flox-action@5bb9eaaffbeaa699a8251a1ae21ecf4c8e0e37d4 # v2.7.0
+      - uses: flox/install-flox-action@01c62cd3b05c23d6d9ed6d420a6f7dcf1ee6437b # v2.8.0
       - name: Format
         run: flox activate -- bash -c 'cd infra && tofu fmt -check -recursive'
       - name: Validate
@@ -52,7 +52,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: flox/install-flox-action@5bb9eaaffbeaa699a8251a1ae21ecf4c8e0e37d4 # v2.7.0
+      - uses: flox/install-flox-action@01c62cd3b05c23d6d9ed6d420a6f7dcf1ee6437b # v2.8.0
       - name: actionlint
         run: flox activate -- actionlint
       - name: zizmor
